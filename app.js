@@ -138,6 +138,9 @@ $("#signin").addEventListener("click", async () => {
   btn.disabled = true; btn.textContent = "Signing in…";
   const provider = new GoogleAuthProvider();
   provider.setCustomParameters({ prompt: "select_account" });
+  if (new URLSearchParams(location.search).get("signin") === "redirect") {
+    try { await signInWithRedirect(auth, provider); return; } catch (e) { gateError("Sign-in failed: " + (e.code || e.message)); }
+  }
   try {
     await signInWithPopup(auth, provider);
   } catch (e) {
