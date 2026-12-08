@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#07080B">
+<title>Instinct Project Hub</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%237C6BFF'/%3E%3Cpath d='M12 5l7 4-7 4-7-4 7-4z' fill='white'/%3E%3C/svg%3E">
+</head>
+<body>
+<div id="app" hidden>
+  <div class="app">
+    <aside class="sidebar" id="sidebar"></aside>
+    <main class="main">
+      <header class="topbar" id="topbar"></header>
+      <div class="content" id="view"></div>
+    </main>
+  </div>
+</div>
+
+<div id="gate" class="gate">
+  <div class="gate-card">
+    <div class="logo logo-lg">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 3 8l9 5 9-5-9-5Z"/><path d="M3 13l9 5 9-5"/></svg>
+    </div>
+    <h1>Instinct Project Hub</h1>
+    <p id="gate-msg">Sign in to open your projects.</p>
+    <button id="signin" class="btn btn-primary btn-lg">Sign in with Google</button>
+    <div id="gate-err" class="gate-err" hidden></div>
+    <p class="gate-note">Your projects are stored in your own Firebase project and readable only by your Google account.</p>
+  </div>
+</div>
+
+<div id="toasts" class="toasts"></div>
+<div id="modal" class="modal" hidden><div class="modal-card" id="modal-card"></div></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>
